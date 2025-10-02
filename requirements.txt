@@ -1,0 +1,22 @@
+# Interface Web (pour Streamlit si utilisé)
+flask
+
+# Conversions, formatage texte, etc.
+python-docx
+
+# Backend général
+dotenv
+python-dotenv
+openai
+
+# LangChain + FAISS
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+
+# Google API
+google-generativeai
+google-generativeai Pillow
+request
+
